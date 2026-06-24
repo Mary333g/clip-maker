@@ -1,0 +1,43 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Output files
+result_clip.mp4
+result_clip1.mp4
+*.mp4
+*.mov
+*.MOV
+
+# User videos & music
+videos/
+music/
+
+# Generated overlay
+_overlay_generated.png
+overlay_test.png
+
+# Claude / tooling
+.claude/
+.superpowers/
+docs/
+
+# Binary assets
+*.task
+*.otf
+*.ttf
+favicon.png
+
+# Static overlay (generated at runtime)
+overlay.png
+overlay_test.png
+
+# Temp
+*.tmp

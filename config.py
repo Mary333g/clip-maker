@@ -1,0 +1,2 @@
+EVENT_NAME = "Applied AI"
+EVENT_LOCATION = "PHUKET"
